@@ -19,8 +19,7 @@ The snapshot of the dashboard is shown above, providing a visual representation 
 🔗 Power BI Dashboard Link
 You can explore the full interactive version of the dashboard using the link below:
 
-👉 
-
+👉 https://bit.ly/499CN84
 
 
 
