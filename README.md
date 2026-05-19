@@ -16,4 +16,11 @@ Overall, this project demonstrates strong data visualization skills, effective u
 The snapshot of the dashboard is shown above, providing a visual representation of the overall design, layout, and key insights of the Indian Defence Intelligence Dashboard.
 👉 https://github.com/rohitrajput65095-netizen/Indian-Defence-Analysis/blob/main/Defence%20Dashboard%20Analysis.png
 
+🔗 Power BI Dashboard Link
+You can explore the full interactive version of the dashboard using the link below:
+
+👉 
+
+
+
 
